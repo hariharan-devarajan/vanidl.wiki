@@ -1,1 +1,1 @@
-Welcome to the vanidl wiki!
+Welcome to the VaniDL!
